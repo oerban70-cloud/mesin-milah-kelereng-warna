@@ -1,7 +1,7 @@
 /*
  * Mesin Milah Kelereng Warna - ESP32 + TCS3200 + Servo
+ * Video YouTube (Short): https://youtube.com/shorts/A3bZaZF7YyA
  * Channel: Sagalana - https://www.youtube.com/@sagalana8347
- * (link video YouTube ditambahkan setelah upload)
  *
  * Cara kerja:
  *  - Satu kelereng berhenti di kantong baca, tepat di atas sensor
