@@ -5,7 +5,7 @@ satu kelereng berhenti di kantong baca, sensor warna TCS3200
 membaca merah, hijau, biru bergantian, lalu servo pemilah
 mengarahkan corong ke wadah warna itu dan pintu kantong membuka.
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/A3bZaZF7YyA
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
