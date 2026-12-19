@@ -6,6 +6,7 @@ membaca merah, hijau, biru bergantian, lalu servo pemilah
 mengarahkan corong ke wadah warna itu dan pintu kantong membuka.
 
 Video YouTube (Short): https://youtube.com/shorts/A3bZaZF7YyA
+Video tutorial lengkap: https://www.youtube.com/watch?v=1SNzYkkUEEQ
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
